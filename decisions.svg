@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 990 310" role="img" aria-labelledby="title desc">
+<title id="title">When did adding call language change a decision?</title>
+<desc id="desc">Each tile compares the correctness of the financial and full models in one test. Apple has 2 corrections and 2 new errors in its own history. The transfer test has a net gain of 3, all from Apple.</desc>
+<rect width="990" height="310" rx="16" fill="#f4f7f5"/>
+<g font-family="Arial, sans-serif" fill="#163541">
+<text x="26" y="36" font-size="25" font-weight="700">When did language change the forecast?</text>
+<rect x="580" y="21" width="15" height="15" rx="3" fill="#007660"><title>Corrected</title></rect>
+<text x="603" y="34" font-size="15" font-weight="400">Corrected</text>
+<rect x="706" y="21" width="15" height="15" rx="3" fill="#b34b24"><title>New error</title></rect>
+<text x="729" y="34" font-size="15" font-weight="400">New error</text>
+<rect x="832" y="21" width="15" height="15" rx="3" fill="#e0e9e7"><title>No change</title></rect>
+<text x="855" y="34" font-size="15" font-weight="400">No change</text>
+<text x="26" y="69" font-size="17" font-weight="700">Apple   /   60 own-history forecasts</text>
+<text x="655" y="69" font-size="17" font-weight="700">Held-out firm   /   4 forecasts each</text>
+<text x="64" y="97" font-size="14" font-weight="400">12</text>
+<text x="101" y="97" font-size="14" font-weight="400">13</text>
+<text x="138" y="97" font-size="14" font-weight="400">14</text>
+<text x="175" y="97" font-size="14" font-weight="400">15</text>
+<text x="212" y="97" font-size="14" font-weight="400">16</text>
+<text x="249" y="97" font-size="14" font-weight="400">17</text>
+<text x="286" y="97" font-size="14" font-weight="400">18</text>
+<text x="323" y="97" font-size="14" font-weight="400">19</text>
+<text x="360" y="97" font-size="14" font-weight="400">20</text>
+<text x="397" y="97" font-size="14" font-weight="400">21</text>
+<text x="434" y="97" font-size="14" font-weight="400">22</text>
+<text x="471" y="97" font-size="14" font-weight="400">23</text>
+<text x="508" y="97" font-size="14" font-weight="400">24</text>
+<text x="545" y="97" font-size="14" font-weight="400">25</text>
+<text x="582" y="97" font-size="14" font-weight="400">26</text>
+<text x="26" y="124" font-size="15" font-weight="700">Q1</text>
+<text x="26" y="158" font-size="15" font-weight="700">Q2</text>
+<text x="26" y="192" font-size="15" font-weight="700">Q3</text>
+<text x="26" y="226" font-size="15" font-weight="700">Q4</text>
+<rect x="60" y="105" width="26" height="26" rx="3" fill="#e0e9e7"><title>AAPL FY2012Q1 · unchanged</title></rect>
+<rect x="60" y="139" width="26" height="26" rx="3" fill="#007660"><title>AAPL FY2012Q2 · corrected</title></rect>
+<rect x="60" y="173" width="26" height="26" rx="3" fill="#e0e9e7"><title>AAPL FY2012Q3 · unchanged</title></rect>
+<rect x="60" y="207" width="26" height="26" rx="3" fill="#e0e9e7"><title>AAPL FY2012Q4 · unchanged</title></rect>
+<rect x="97" y="105" width="26" height="26" rx="3" fill="#007660"><title>AAPL FY2013Q1 · corrected</title></rect>
+<rect x="97" y="139" width="26" height="26" rx="3" fill="#e0e9e7"><title>AAPL FY2013Q2 · unchanged</title></rect>
+<rect x="97" y="173" width="26" height="26" rx="3" fill="#e0e9e7"><title>AAPL FY2013Q3 · unchanged</title></rect>
+<rect x="97" y="207" width="26" height="26" rx="3" fill="#e0e9e7"><title>AAPL FY2013Q4 · unchanged</title></rect>
+<rect x="134" y="105" width="26" height="26" rx="3" fill="#e0e9e7"><title>AAPL FY2014Q1 · unchanged</title></rect>
+<rect x="134" y="139" width="26" height="26" rx="3" fill="#b34b24"><title>AAPL FY2014Q2 · new error</title></rect>
+<rect x="134" y="173" width="26" height="26" rx="3" fill="#e0e9e7"><title>AAPL FY2014Q3 · unchanged</title></rect>
+<rect x="134" y="207" width="26" height="26" rx="3" fill="#e0e9e7"><title>AAPL FY2014Q4 · unchanged</title></rect>
+<rect x="171" y="105" width="26" height="26" rx="3" fill="#e0e9e7"><title>AAPL FY2015Q1 · unchanged</title></rect>
+<rect x="171" y="139" width="26" height="26" rx="3" fill="#e0e9e7"><title>AAPL FY2015Q2 · unchanged</title></rect>
+<rect x="171" y="173" width="26" height="26" rx="3" fill="#e0e9e7"><title>AAPL FY2015Q3 · unchanged</title></rect>
+<rect x="171" y="207" width="26" height="26" rx="3" fill="#e0e9e7"><title>AAPL FY2015Q4 · unchanged</title></rect>
+<rect x="208" y="105" width="26" height="26" rx="3" fill="#e0e9e7"><title>AAPL FY2016Q1 · unchanged</title></rect>
+<rect x="208" y="139" width="26" height="26" rx="3" fill="#e0e9e7"><title>AAPL FY2016Q2 · unchanged</title></rect>
+<rect x="208" y="173" width="26" height="26" rx="3" fill="#e0e9e7"><title>AAPL FY2016Q3 · unchanged</title></rect>
+<rect x="208" y="207" width="26" height="26" rx="3" fill="#e0e9e7"><title>AAPL FY2016Q4 · unchanged</title></rect>
+<rect x="245" y="105" width="26" height="26" rx="3" fill="#e0e9e7"><title>AAPL FY2017Q1 · unchanged</title></rect>
+<rect x="245" y="139" width="26" height="26" rx="3" fill="#e0e9e7"><title>AAPL FY2017Q2 · unchanged</title></rect>
+<rect x="245" y="173" width="26" height="26" rx="3" fill="#e0e9e7"><title>AAPL FY2017Q3 · unchanged</title></rect>
+<rect x="245" y="207" width="26" height="26" rx="3" fill="#e0e9e7"><title>AAPL FY2017Q4 · unchanged</title></rect>
+<rect x="282" y="105" width="26" height="26" rx="3" fill="#e0e9e7"><title>AAPL FY2018Q1 · unchanged</title></rect>
+<rect x="282" y="139" width="26" height="26" rx="3" fill="#e0e9e7"><title>AAPL FY2018Q2 · unchanged</title></rect>
+<rect x="282" y="173" width="26" height="26" rx="3" fill="#e0e9e7"><title>AAPL FY2018Q3 · unchanged</title></rect>
+<rect x="282" y="207" width="26" height="26" rx="3" fill="#e0e9e7"><title>AAPL FY2018Q4 · unchanged</title></rect>
+<rect x="319" y="105" width="26" height="26" rx="3" fill="#e0e9e7"><title>AAPL FY2019Q1 · unchanged</title></rect>
+<rect x="319" y="139" width="26" height="26" rx="3" fill="#e0e9e7"><title>AAPL FY2019Q2 · unchanged</title></rect>
+<rect x="319" y="173" width="26" height="26" rx="3" fill="#e0e9e7"><title>AAPL FY2019Q3 · unchanged</title></rect>
+<rect x="319" y="207" width="26" height="26" rx="3" fill="#e0e9e7"><title>AAPL FY2019Q4 · unchanged</title></rect>
+<rect x="356" y="105" width="26" height="26" rx="3" fill="#e0e9e7"><title>AAPL FY2020Q1 · unchanged</title></rect>
+<rect x="356" y="139" width="26" height="26" rx="3" fill="#e0e9e7"><title>AAPL FY2020Q2 · unchanged</title></rect>
+<rect x="356" y="173" width="26" height="26" rx="3" fill="#e0e9e7"><title>AAPL FY2020Q3 · unchanged</title></rect>
+<rect x="356" y="207" width="26" height="26" rx="3" fill="#e0e9e7"><title>AAPL FY2020Q4 · unchanged</title></rect>
+<rect x="393" y="105" width="26" height="26" rx="3" fill="#e0e9e7"><title>AAPL FY2021Q1 · unchanged</title></rect>
+<rect x="393" y="139" width="26" height="26" rx="3" fill="#e0e9e7"><title>AAPL FY2021Q2 · unchanged</title></rect>
+<rect x="393" y="173" width="26" height="26" rx="3" fill="#e0e9e7"><title>AAPL FY2021Q3 · unchanged</title></rect>
+<rect x="393" y="207" width="26" height="26" rx="3" fill="#e0e9e7"><title>AAPL FY2021Q4 · unchanged</title></rect>
+<rect x="430" y="105" width="26" height="26" rx="3" fill="#e0e9e7"><title>AAPL FY2022Q1 · unchanged</title></rect>
+<rect x="430" y="139" width="26" height="26" rx="3" fill="#e0e9e7"><title>AAPL FY2022Q2 · unchanged</title></rect>
+<rect x="430" y="173" width="26" height="26" rx="3" fill="#b34b24"><title>AAPL FY2022Q3 · new error</title></rect>
+<rect x="430" y="207" width="26" height="26" rx="3" fill="#e0e9e7"><title>AAPL FY2022Q4 · unchanged</title></rect>
+<rect x="467" y="105" width="26" height="26" rx="3" fill="#e0e9e7"><title>AAPL FY2023Q1 · unchanged</title></rect>
+<rect x="467" y="139" width="26" height="26" rx="3" fill="#e0e9e7"><title>AAPL FY2023Q2 · unchanged</title></rect>
+<rect x="467" y="173" width="26" height="26" rx="3" fill="#e0e9e7"><title>AAPL FY2023Q3 · unchanged</title></rect>
+<rect x="467" y="207" width="26" height="26" rx="3" fill="#e0e9e7"><title>AAPL FY2023Q4 · unchanged</title></rect>
+<rect x="504" y="105" width="26" height="26" rx="3" fill="#e0e9e7"><title>AAPL FY2024Q1 · unchanged</title></rect>
+<rect x="504" y="139" width="26" height="26" rx="3" fill="#e0e9e7"><title>AAPL FY2024Q2 · unchanged</title></rect>
+<rect x="504" y="173" width="26" height="26" rx="3" fill="#e0e9e7"><title>AAPL FY2024Q3 · unchanged</title></rect>
+<rect x="504" y="207" width="26" height="26" rx="3" fill="#e0e9e7"><title>AAPL FY2024Q4 · unchanged</title></rect>
+<rect x="541" y="105" width="26" height="26" rx="3" fill="#e0e9e7"><title>AAPL FY2025Q1 · unchanged</title></rect>
+<rect x="541" y="139" width="26" height="26" rx="3" fill="#e0e9e7"><title>AAPL FY2025Q2 · unchanged</title></rect>
+<rect x="541" y="173" width="26" height="26" rx="3" fill="#e0e9e7"><title>AAPL FY2025Q3 · unchanged</title></rect>
+<rect x="541" y="207" width="26" height="26" rx="3" fill="#e0e9e7"><title>AAPL FY2025Q4 · unchanged</title></rect>
+<rect x="578" y="105" width="26" height="26" rx="3" fill="#e0e9e7"><title>AAPL FY2026Q1 · unchanged</title></rect>
+<rect x="578" y="139" width="26" height="26" rx="3" fill="#e0e9e7"><title>AAPL FY2026Q2 · unchanged</title></rect>
+<rect x="578" y="173" width="26" height="26" rx="3" fill="#e0e9e7"><title>AAPL FY2026Q3 · unchanged</title></rect>
+<rect x="578" y="207" width="26" height="26" rx="3" fill="#e0e9e7"><title>AAPL FY2026Q4 · unchanged</title></rect>
+<text x="655" y="129" font-size="16" font-weight="700">AAPL</text>
+<rect x="744" y="108" width="30" height="30" rx="3" fill="#007660"><title>AAPL FY2026Q1 · corrected</title></rect>
+<rect x="791" y="108" width="30" height="30" rx="3" fill="#e0e9e7"><title>AAPL FY2026Q2 · unchanged</title></rect>
+<rect x="838" y="108" width="30" height="30" rx="3" fill="#007660"><title>AAPL FY2026Q3 · corrected</title></rect>
+<rect x="885" y="108" width="30" height="30" rx="3" fill="#007660"><title>AAPL FY2026Q4 · corrected</title></rect>
+<text x="655" y="170" font-size="16" font-weight="700">MSFT</text>
+<rect x="744" y="149" width="30" height="30" rx="3" fill="#007660"><title>MSFT FY2026Q2 · corrected</title></rect>
+<rect x="791" y="149" width="30" height="30" rx="3" fill="#b34b24"><title>MSFT FY2026Q3 · new error</title></rect>
+<rect x="838" y="149" width="30" height="30" rx="3" fill="#b34b24"><title>MSFT FY2026Q4 · new error</title></rect>
+<rect x="885" y="149" width="30" height="30" rx="3" fill="#007660"><title>MSFT FY2027Q1 · corrected</title></rect>
+<text x="655" y="211" font-size="16" font-weight="700">META</text>
+<rect x="744" y="190" width="30" height="30" rx="3" fill="#e0e9e7"><title>META FY2025Q4 · unchanged</title></rect>
+<rect x="791" y="190" width="30" height="30" rx="3" fill="#e0e9e7"><title>META FY2026Q1 · unchanged</title></rect>
+<rect x="838" y="190" width="30" height="30" rx="3" fill="#e0e9e7"><title>META FY2026Q2 · unchanged</title></rect>
+<rect x="885" y="190" width="30" height="30" rx="3" fill="#e0e9e7"><title>META FY2026Q3 · unchanged</title></rect>
+<text x="26" y="262" font-size="15" font-weight="400">Fiscal years 2012–2026</text>
+<text x="655" y="262" font-size="15" font-weight="400">Calendar quarters in 2026</text>
+<text x="26" y="289" font-size="15" font-weight="400">Each tile is one call. Unchanged directions can still have different scores. The two panels share Apple events.</text>
+</g></svg>

@@ -1,0 +1,19 @@
+{
+  "illustrative": true,
+  "ticker": "DEMO",
+  "period": "FY2026Q3",
+  "day": "2026-12-10",
+  "sales_b": 108,
+  "prior_sales_b": 100,
+  "eps": 2.18,
+  "prior_eps": 2,
+  "gm": 46.2,
+  "low": 45,
+  "high": 46,
+  "complete": true,
+  "accounting_checked": true,
+  "guide_checked": true,
+  "language": "en",
+  "financial_source": "https://example.org/fictional-figures",
+  "transcript_source": "https://example.org/fictional-words"
+}

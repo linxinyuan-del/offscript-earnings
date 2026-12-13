@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>OffScript | Earnings and language</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#142c38;--blue:#244450;--slate:#4f6470;--green:#006957;--leaf:#b0e9c9;--rule:#d8e0dd;--mist:#f3f6f3;--paper:#fff;--rust:#9e431f;--blush:#fff0e6}
+body{font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;color:var(--ink);background:var(--mist);margin:0;font-variant-numeric:tabular-nums}
+h1,h2,h3,p{margin:0}
+.wrap{width:min(1150px,94%);margin:auto}
+header{background:white;border-bottom:1px solid var(--rule)}
+.flex,nav,.row{display:flex;align-items:center;gap:12px;justify-content:space-between;flex-wrap:wrap}
+nav{min-height:69px}.logo{display:flex;align-items:center;gap:11px;font-size:24px;font-weight:720;letter-spacing:-.9px}.mark{background:#0a574e;border-radius:10px;padding:5px;width:36px;height:36px}
+.actions{display:flex;gap:5px;flex-wrap:wrap;align-items:center}
+button,select,input,textarea{font:inherit;color:inherit;min-height:38px;border:1px solid #bacbc7;border-radius:8px;background:white;padding:7px 12px}
+button,select{cursor:pointer;font-weight:600;font-size:14px}button:hover,select:hover{background:#e1f1ec}button:focus-visible,select:focus-visible,a:focus-visible,textarea:focus-visible{outline:3px solid #218770;outline-offset:2px}
+nav button{border-color:transparent;color:var(--slate)}nav button[aria-pressed=true],.primary{background:var(--ink);color:white}
+.primary:hover{background:#1a5053}button:disabled{opacity:.45;cursor:default}
+.tag{font-size:11px;color:#46645b;letter-spacing:1.55px;font-weight:750;text-transform:uppercase}
+.small,small{color:var(--slate);font-size:13px}
+main{padding:25px 0 28px}.title{margin-bottom:20px}h1{font:normal clamp(28px,3.4vw,43px)/1.12 Georgia,serif;letter-spacing:-.03em;margin:6px 0 6px}
+h2{font-size:19px;letter-spacing:-.35px;font-weight:650}h3{font-size:14px}
+#choose{margin:0 0 15px;align-items:center}#period{width:148px}#choose .small{font-size:12px}
+.hero{display:grid;grid-template-columns:1fr 1.08fr;background:var(--ink);color:white;border-radius:17px;padding:26px 29px;gap:28px;align-items:center}
+.hero .tag,.hero strong{color:var(--leaf)}.hero .small{color:#c4d7dc}.hero .value{display:inline-block;font:normal clamp(48px,6vw,76px)/1.18 Georgia,serif;letter-spacing:-2px}
+.hero .arrow{font-size:18px;font-weight:550;line-height:1.3;color:var(--leaf)}.hero .callout{margin-top:8px;color:#dfebed;font-size:14px}
+.sbar{display:grid;grid-template-columns:119px 1fr 58px;gap:12px;align-items:center;padding:8px 0;font-size:14px}
+.rail{height:10px;position:relative;border-radius:3px;background:#395460}.rail i{display:block;height:100%;border-radius:3px;background:#9aacbc}
+.rail:after{content:"";position:absolute;left:50%;height:18px;top:-4px;border-left:1px solid white}
+.sbar b{text-align:right}.sbar.main .rail i{background:var(--leaf)}.sbar.main b{color:var(--leaf)}
+#revealbar{background:#e4ece8;border-radius:10px;padding:12px 17px;margin-top:13px}
+#revealbar.err{background:var(--blush);color:#7f371d}#revealbar.good{background:#dcefe5;color:#155744}
+#revealbar p{font-size:14px}
+.grid{display:grid;grid-template-columns:1fr 1.15fr;gap:17px;margin:17px 0}
+.panel{background:#fff;border:1px solid var(--rule);border-radius:15px;padding:20px 23px;min-width:0}
+.panel h2{margin:3px 0 5px}
+table{width:100%;border-collapse:collapse;margin-top:12px;text-align:right;font-size:14px}th,td{padding:10px 4px;border-bottom:1px solid #e3e9e6}th{font-size:12px;font-weight:550;color:#506772}th:first-child,td:first-child{text-align:left;padding-left:0}
+td:last-child,th:last-child{padding-right:0}tr:last-child td{border-bottom:none}tr.hi td{font-weight:660;color:var(--green)}
+.green{color:var(--green)}.rust{color:var(--rust)}.callout{font-size:14px;margin-top:14px}.hint{background:#f0f6f3;border-radius:8px;margin-top:12px;padding:11px 14px;font-size:13px}
+footer{color:#526873;font-size:13px;padding:18px 0 25px;border-top:1px solid var(--rule)}
+a{color:var(--green);text-underline-offset:3px;font-weight:550}
+details{margin:10px 0 0}summary{font-size:14px;color:var(--green);font-weight:600;cursor:pointer}
+[hidden]{display:none!important}
+.file{display:grid;gap:5px;flex:1;min-width:0}label{font-weight:600;font-size:14px}input[type=file]{font-size:13px;padding:7px;width:100%;max-width:100%}
+#inputs .row{margin:17px 0;align-items:flex-start}
+#warning{color:var(--rust);font-weight:600}
+.mini{padding:0 11px}.subnav{font-size:13px}.wide{overflow-x:auto}
+.note{margin:12px 0 0;max-width:85ch;color:var(--slate)}
+.kicker{padding:7px 13px;border-radius:25px;background:#e4efe9;color:#23634e;font-size:12px;font-weight:650}
+.tight{gap:7px}#changes button{font-size:13px}
+@media(max-width:830px){.hero,.grid{grid-template-columns:1fr}.hero{gap:14px}.wrap{width:94%}.grid{gap:13px}.logo{font-size:22px}#status{display:none}nav{padding:12px 0}.title{margin-bottom:14px}main{padding-top:18px}}
+@media(max-width:560px){body{font-size:14px}.wrap{width:93%}.logo{width:100%}.actions{gap:3px}nav .actions{width:100%}nav button{flex:1;padding:6px 8px}#choose .actions{width:100%}#period{flex:1}.hero,.panel{padding:17px 16px}.sbar{font-size:13px;grid-template-columns:108px 1fr 51px;gap:7px}th,td{font-size:12px;padding:9px 3px}.file{flex-basis:100%}h2{font-size:18px}.wide table{min-width:500px}#revealbar button{width:100%}.kicker{display:none}}
+@media print{nav .actions,#choose button,#reveal,#inputs,footer,#changes{display:none}.hero{background:white;color:var(--ink);border:1px solid #ccc}.hero *{color:var(--ink)!important}body{background:white}.panel{break-inside:avoid}}
+.fields{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:13px 0}.fields label{display:grid;gap:5px;align-content:start}.fields input,.fields select{width:100%;min-width:0;font-size:14px;font-weight:400}.span2{grid-column:span 2}.check{display:flex;align-items:center;gap:9px;font-size:14px;font-weight:400}.check input{min-height:0;width:17px;height:17px;flex-shrink:0}.sm{font-size:13px;color:var(--slate);font-weight:400}
+textarea{width:100%;font:13px/1.45 ui-monospace,SFMono-Regular,monospace;margin-top:6px;resize:vertical}
+#inputs{margin-bottom:15px}#warning:not(:empty){margin-top:14px}#compare{background:#e4efe9}#testing .actions{margin:10px 0}#flips button{margin:5px 4px 2px 0}#testnote,.guide{max-width:88ch}#issuer{max-width:100%}
+@media(max-width:820px){.fields{grid-template-columns:repeat(2,minmax(0,1fr))}#issuer{width:100%}.span2{grid-column:1/-1}.fields label{font-size:13px}.fields input{padding:6px}}
+@media(max-width:450px){.fields{grid-template-columns:1fr}}
+</style></head>
+<body>
+<header><nav class="wrap" aria-label="Workspace">
+<div class="logo"><svg viewBox="0 0 28 28" class="mark" aria-hidden="true"><path d="M4 14v5m5-12v14m5-17v17m5-11v11m5-8v6" stroke="#c6f2d5" fill="none" stroke-linecap="round" stroke-width="2.5"/></svg>OffScript</div>
+<div class="actions"><button id="tabNew" aria-pressed="false">New call</button><button id="tabResults" aria-pressed="false">Backtest</button></div>
+<div id="status" class="small">104 calls &nbsp; · &nbsp; Offline research</div></nav></header>
+<main class="wrap">
+<div class="title"><div class="tag" id="eyebrow">OffScript · Earnings-call research</div><h1 id="heading">What happens when management goes off script?</h1>
+<p id="subheading" class="small">Estimate relative performance over 20 trading intervals from the next close. The training data end in 2026.</p></div>
+<section id="choose" class="row"><div class="actions"><select id="issuer" aria-label="Company or experiment"><option value="AAPL">Apple · AAPL</option><option value="MSFT">Microsoft · MSFT</option><option value="META">Meta · META</option><option value="transfer">Cross-company test</option></select></div></section>
+<section id="inputs" class="panel" hidden>
+<div class="tag">Local analysis &nbsp; · &nbsp; Any ticker</div>
+<div class="row"><div><h2>Enter a company’s figures and call</h2><p class="small">Use a full English earnings call and quarterly US GAAP comparables. Your entries stay on this page.</p></div>
+<div class="actions"><button id="trial">Try a fictional company</button><button id="clear">Clear</button></div></div>
+<div class="hint">For a language-only score, enter the ticker, period, both dates, transcript link and complete tagged text. For a description alone, paste any tagged English excerpt. Apple, Microsoft and Meta have their own models. For other tickers, opt in to an experimental estimate using past calls from these companies. The Python toolkit also fits your own archive.</div>
+<form id="newform" autocomplete="off">
+<div class="fields">
+<label>Ticker<input id="ticker" placeholder="e.g. XYZ" maxlength="12"></label><label>Fiscal quarter<input id="fiscal" placeholder="FY2026Q3"></label>
+<label>Call day · New York<input type="date" id="day"></label><label>Both public · New York<input type="datetime-local" id="when"></label>
+<label>Sales · USD billions<input id="sales_b" type="number" step="any"></label><label>Year-ago sales · USD bn<input id="prior_sales_b" type="number" step="any"></label>
+<label>Diluted EPS · USD<input id="eps" type="number" step="any"></label><label>Year-ago EPS · USD<input id="prior_eps" type="number" step="any"></label>
+<label>Gross margin · %<input id="gm" type="number" step="any"></label>
+<label>Next quarter’s margin<select id="guide"><option value="">Select guidance</option><option value="yes">Numerical guidance</option><option value="no">None or qualitative</option></select></label>
+<label>Low · %<input id="low" type="number" step="any"></label><label>High · %<input id="high" type="number" step="any"></label>
+<label class="span2">Financial release<input id="financial_source" type="url" placeholder="https://…"></label><label class="span2">Transcript source<input id="transcript_source" type="url" placeholder="https://…"></label>
+</div>
+<label>Role-tagged English transcript<textarea id="speech" rows="7" spellcheck="false" placeholder="[prepared] CEO: …&#10;[analyst] Analyst A: …&#10;[answer] CFO: …"></textarea></label>
+<div class="row"><label class="file">Or load a tagged TXT file<input type="file" id="upload" accept=".txt,text/plain"></label>
+<div class="file"><details><summary>How do I label speakers?</summary><p class="small">Start every new turn with [prepared], [analyst], [answer] or [operator], then a name and a colon. Use [operator] for logistics. Remove summaries. Score only complete calls with at least 100 words per substantive section. Use the Python prepare command to tag named speakers from a roster.</p></details></div></div>
+<label class="check"><input type="checkbox" id="reviewed">I verified the complete English earnings call, its same-day availability and any financial inputs used.</label>
+<label class="check"><input type="checkbox" id="permit">Allow experimental transfer for an issuer without its own model.</label>
+<div class="row"><div class="actions"><button class="primary" type="button" id="analyze">Calculate score</button><button type="button" id="words">Score from language only</button><button type="button" id="tone">Describe wording</button></div>
+<span id="mode" class="small">No live data connection</span></div>
+</form>
+<p id="warning" role="alert"></p>
+<div id="described" class="hint" hidden></div>
+</section>
+<section id="workspace">
+<div id="hero" class="hero" aria-live="polite">
+<div><div class="tag" id="stamp"></div>
+<div class="row" style="justify-content:flex-start;gap:17px"><span class="value" id="score"></span><span class="arrow" id="direction"></span></div>
+<div id="delta" class="callout"></div>
+<p id="train" class="small"></p></div>
+<div><div id="bars"></div><div class="small" style="text-align:right">Vertical mark · 50% cutoff</div></div>
+</div>
+<div class="grid">
+<div class="panel">
+<div class="tag">01 &nbsp; Financial statements</div><h2>What changed year over year?</h2>
+<p class="small">Quarterly sales in USD billions and GAAP diluted EPS.</p>
+<table><thead><tr><th>Measure</th><th>Current</th><th>Year ago</th><th>Change</th></tr></thead><tbody id="financial"></tbody></table>
+<div class="hint" id="guidance"></div>
+<p class="callout" id="finSource"></p></div>
+<div class="panel">
+<div class="tag">02 &nbsp; Language</div><h2>How did the tone change?</h2>
+<p class="small">Terms per 1,000 words. Net tone is positive minus negative.</p>
+<table><thead><tr><th>Measure</th><th>This call</th><th id="refname">Prior 4 avg.</th></tr></thead><tbody id="language"></tbody></table>
+<p id="insight" class="hint"></p>
+<p class="callout" id="textSource"></p>
+</div></div>
+<div class="panel"><h2>Behind the score</h2><p id="counts" class="small"></p>
+<details><summary>Inspect speaker counts</summary><div class="wide">
+<table><thead><tr><th>Section</th><th>Words</th><th>Positive</th><th>Negative</th><th>Uncertain</th><th>Negated</th></tr></thead><tbody id="turns"></tbody></table></div></details>
+<p class="note">A larger score is a stronger model lean toward outperformance. These estimates are uncalibrated. The difference between models includes refitting the financial coefficients. Text measures wording. A speaker’s private feelings are unobserved.</p></div>
+</section>
+<section id="testing" hidden><div class="panel">
+<div class="tag" id="testtag"></div><h2 id="testtitle"></h2><p class="note" id="testnote"></p>
+<div class="wide"><table><thead><tr><th>Model</th><th>Correct</th><th>Accuracy</th><th>Balanced</th><th>Brier ↓</th><th>Non-wins found</th></tr></thead><tbody id="performance"></tbody></table></div>
+<p class="hint" id="interval"></p></div>
+<div class="grid"><div class="panel"><h2>Evidence and limits</h2><p class="note">In the 12 tests that held out a company, the full model made three additional correct decisions in total. All three net gains came from Apple. The sample covers only three technology companies. Stock returns cannot identify investor motives.</p></div>
+<div class="panel"><h2>How to read the test</h2><p class="note" id="how"></p><p class="note">The first 12 calls initialize the models. Each subsequent fit uses only prior outcomes that ended before that call. The index and stocks exclude dividends. Lower Brier loss indicates smaller squared probability errors. Balanced accuracy gives both outcomes equal weight.</p>
+<p class="note">Three large technology companies, overlapping windows and reused data limit generalization. No independent future period has been observed.</p></div></div>
+</section>
+</main>
+<footer class="wrap">Research use only · The price spread is measured in percentage points (pp). No demonstrated trading advantage. The public edition contains fitted models and aggregate results.</footer>
+<script id="research" type="application/json">{"models":{"AAPL":{"model":{"base":0.6081081081081081,"n":72,"sources":["AAPL"],"cutoff":"2026-12-02","fits":{"combined":{"intercept":0.4433608621339198,"terms":{"sales_growth":[16.9133569889733,22.01418830033066,-0.192206807601997],"eps_growth":[25.697647784617075,35.12493725366894,-0.029306992048736016],"margin":[41.07222222222222,3.7189911349354405,0.12826671314962737],"gap":[-0.9937499999999998,1.4700467089140021,-0.04839766451954445],"missing":[0.05555555555555555,0.2290614236454256,-0.055618746845449464],"prepared_net":[20.31439866762348,5.956596526247041,0.03232915557628262],"answer_shift":[-8.453537491690065,6.342390524066599,0.08250964934029954],"answer_uncertainty":[9.415464894479575,2.4114712690514057,0.07802530931885],"analyst_negative":[5.244274306669052,2.6318370761348757,-0.031876715793628205]}},"financial":{"intercept":0.4416601533715225,"terms":{"sales_growth":[16.9133569889733,22.01418830033066,-0.20036318644366372],"eps_growth":[25.697647784617075,35.12493725366894,-0.03254948247610994],"margin":[41.07222222222222,3.7189911349354405,0.13371672829196177],"gap":[-0.9937499999999998,1.4700467089140021,-0.05036162293400478],"missing":[0.05555555555555555,0.2290614236454256,-0.06304593565623262]}},"management":{"intercept":0.4430869095239198,"terms":{"sales_growth":[16.9133569889733,22.01418830033066,-0.19288207725393175],"eps_growth":[25.697647784617075,35.12493725366894,-0.03160053010022204],"margin":[41.07222222222222,3.7189911349354405,0.12595414214246978],"gap":[-0.9937499999999998,1.4700467089140021,-0.04349281501447565],"missing":[0.05555555555555555,0.2290614236454256,-0.05678466099228923],"prepared_net":[20.31439866762348,5.956596526247041,0.03774055707583541],"answer_shift":[-8.453537491690065,6.342390524066599,0.0857331463722101],"answer_uncertainty":[9.415464894479575,2.4114712690514057,0.07814789617171203]}},"language":{"intercept":0.44237241715586184,"terms":{"prepared_net":[20.31439866762348,5.956596526247041,-0.029302559331355556],"answer_shift":[-8.453537491690065,6.342390524066599,0.14482599497759],"answer_uncertainty":[9.415464894479575,2.4114712690514057,0.06507741630137097],"analyst_negative":[5.244274306669052,2.6318370761348757,-0.030798928616089877]}}},"recent":{"prepared_net":17.24385652773801,"answer_shift":-4.750043044438829,"answer_uncertainty":10.751992980166497,"analyst_negative":5.219856790315195}},"period":"FY2026Q4","metrics":{"always":{"n":60,"correct":38,"accuracy":0.6333333333333333,"wins":38,"win_hits":38,"losses":22,"loss_hits":0,"balanced":0.5,"brier":null},"history":{"n":60,"correct":37,"accuracy":0.6166666666666667,"wins":38,"win_hits":37,"losses":22,"loss_hits":0,"balanced":0.4868421052631579,"brier":0.24232169713425736},"financial":{"n":60,"correct":34,"accuracy":0.5666666666666667,"wins":38,"win_hits":33,"losses":22,"loss_hits":1,"balanced":0.4569377990430622,"brier":0.24840371698057967},"management":{"n":60,"correct":33,"accuracy":0.55,"wins":38,"win_hits":31,"losses":22,"loss_hits":2,"balanced":0.4533492822966507,"brier":0.25449477310246654},"combined":{"n":60,"correct":34,"accuracy":0.5666666666666667,"wins":38,"win_hits":31,"losses":22,"loss_hits":3,"balanced":0.47607655502392343,"brier":0.25686490497395015},"language":{"n":60,"correct":34,"accuracy":0.5666666666666667,"wins":38,"win_hits":32,"losses":22,"loss_hits":2,"balanced":0.4665071770334928,"brier":0.2501338916531874},"quantified":{"n":60,"correct":30,"accuracy":0.5,"wins":38,"win_hits":27,"losses":22,"loss_hits":3,"balanced":0.423444976076555,"brier":0.2605941921120964},"financial_market":{"n":60,"correct":37,"accuracy":0.6166666666666667,"wins":38,"win_hits":33,"losses":22,"loss_hits":4,"balanced":0.5251196172248804,"brier":0.23065571331503512},"combined_market":{"n":60,"correct":35,"accuracy":0.5833333333333334,"wins":38,"win_hits":31,"losses":22,"loss_hits":4,"balanced":0.49880382775119614,"brier":0.23755110368535154}},"paired":{"change":0.008461187993370478,"interval":[0.002838940629632626,0.016433741027053986]},"changes":4,"fixed":2},"MSFT":{"model":{"base":0.4444444444444444,"n":16,"sources":["MSFT"],"cutoff":"2026-11-27","fits":{"combined":{"intercept":-0.22421402765524007,"terms":{"sales_growth":[14.352316111460558,4.708258664473218,-0.104630267538486],"eps_growth":[20.733168981074066,14.869902683245835,-0.05813836802785323],"margin":[68.79295625,1.1175988798361147,-0.003487646079020901],"gap":[0.0,0.0,0.0],"missing":[1.0,0.0,0.0],"prepared_net":[33.280015750441855,6.535655233609851,-0.04590116060207619],"answer_shift":[-22.09534341644949,6.937830343520605,0.1352863105060934],"answer_uncertainty":[7.326557431526641,1.9760827890941828,-0.026558366949773697],"analyst_negative":[5.243317022659136,2.8211181176893496,0.15806643726778996]}},"financial":{"intercept":-0.22433707710157888,"terms":{"sales_growth":[14.352316111460558,4.708258664473218,-0.15135712605535834],"eps_growth":[20.733168981074066,14.869902683245835,-0.08762761187856648],"margin":[68.79295625,1.1175988798361147,-0.02723969431594374],"gap":[0.0,0.0,0.0],"missing":[1.0,0.0,0.0]}},"management":{"intercept":-0.2235302671177375,"terms":{"sales_growth":[14.352316111460558,4.708258664473218,-0.11523275160671423],"eps_growth":[20.733168981074066,14.869902683245835,-0.066254076569757],"margin":[68.79295625,1.1175988798361147,-0.00918651259216429],"gap":[0.0,0.0,0.0],"missing":[1.0,0.0,0.0],"prepared_net":[33.280015750441855,6.535655233609851,-0.05686162076522073],"answer_shift":[-22.09534341644949,6.937830343520605,0.1485075688353013],"answer_uncertainty":[7.326557431526641,1.9760827890941828,-0.03794346823704972]}},"language":{"intercept":-0.22483376590590137,"terms":{"prepared_net":[33.280015750441855,6.535655233609851,-0.06624644043689186],"answer_shift":[-22.09534341644949,6.937830343520605,0.155566880077546],"answer_uncertainty":[7.326557431526641,1.9760827890941828,-0.029772443160134148],"analyst_negative":[5.243317022659136,2.8211181176893496,0.16866356208505653]}}},"recent":{"prepared_net":33.83917383374004,"answer_shift":-22.842920542638637,"answer_uncertainty":7.3656444427723375,"analyst_negative":4.753846972049021}},"period":"FY2027Q1","metrics":{"always":{"n":4,"correct":2,"accuracy":0.5,"wins":2,"win_hits":2,"losses":2,"loss_hits":0,"balanced":0.5,"brier":null},"history":{"n":4,"correct":2,"accuracy":0.5,"wins":2,"win_hits":0,"losses":2,"loss_hits":2,"balanced":0.5,"brier":0.2703832516462467},"financial":{"n":4,"correct":2,"accuracy":0.5,"wins":2,"win_hits":0,"losses":2,"loss_hits":2,"balanced":0.5,"brier":0.28651593797107205},"management":{"n":4,"correct":2,"accuracy":0.5,"wins":2,"win_hits":0,"losses":2,"loss_hits":2,"balanced":0.5,"brier":0.3039004944532857},"combined":{"n":4,"correct":2,"accuracy":0.5,"wins":2,"win_hits":0,"losses":2,"loss_hits":2,"balanced":0.5,"brier":0.3050037703806275},"language":{"n":4,"correct":2,"accuracy":0.5,"wins":2,"win_hits":0,"losses":2,"loss_hits":2,"balanced":0.5,"brier":0.283547734158346},"quantified":{"n":4,"correct":2,"accuracy":0.5,"wins":2,"win_hits":0,"losses":2,"loss_hits":2,"balanced":0.5,"brier":0.29572113333581046},"financial_market":{"n":4,"correct":2,"accuracy":0.5,"wins":2,"win_hits":0,"losses":2,"loss_hits":2,"balanced":0.5,"brier":0.32514487166629674},"combined_market":{"n":4,"correct":2,"accuracy":0.5,"wins":2,"win_hits":0,"losses":2,"loss_hits":2,"balanced":0.5,"brier":0.34296684147429285}},"paired":{"change":0.018487832409555382,"interval":null},"changes":0,"fixed":0},"META":{"model":{"base":0.5,"n":16,"sources":["META"],"cutoff":"2026-11-19","fits":{"combined":{"intercept":0.003161399994420622,"terms":{"sales_growth":[20.04940351405146,9.403162604910325,-0.07273155831497571],"eps_growth":[57.01746637294706,89.08861127259091,0.03455587248346198],"margin":[80.87759375,1.9957507962132774,-0.102059690628426],"gap":[0.0,0.0,0.0],"missing":[1.0,0.0,0.0],"prepared_net":[23.9781316629531,3.6937309826436713,-0.27420676480210676],"answer_shift":[-8.526120811160592,4.5344460823331305,0.20612865178553946],"answer_uncertainty":[9.628155651440972,1.8274826691414654,0.13397138590339797],"analyst_negative":[3.069578395350214,2.665773628557368,0.07069226617292561]}},"financial":{"intercept":0.0042953895167273685,"terms":{"sales_growth":[20.04940351405146,9.403162604910325,-0.12296423563351046],"eps_growth":[57.01746637294706,89.08861127259091,0.0537321722367717],"margin":[80.87759375,1.9957507962132774,-0.13360336628909747],"gap":[0.0,0.0,0.0],"missing":[1.0,0.0,0.0]}},"management":{"intercept":0.0036676173871845173,"terms":{"sales_growth":[20.04940351405146,9.403162604910325,-0.0819918503386437],"eps_growth":[57.01746637294706,89.08861127259091,0.027269314820826996],"margin":[80.87759375,1.9957507962132774,-0.10298585294847375],"gap":[0.0,0.0,0.0],"missing":[1.0,0.0,0.0],"prepared_net":[23.9781316629531,3.6937309826436713,-0.27699826234261443],"answer_shift":[-8.526120811160592,4.5344460823331305,0.19906084196298582],"answer_uncertainty":[9.628155651440972,1.8274826691414654,0.13641772099845378]}},"language":{"intercept":-0.0018838893421324796,"terms":{"prepared_net":[23.9781316629531,3.6937309826436713,-0.2889807905363395],"answer_shift":[-8.526120811160592,4.5344460823331305,0.20784548465021974],"answer_uncertainty":[9.628155651440972,1.8274826691414654,0.14963162038009076],"analyst_negative":[3.069578395350214,2.665773628557368,0.08019203440324812]}}},"recent":{"prepared_net":24.470272832143507,"answer_shift":-10.411961339929164,"answer_uncertainty":7.534978814443316,"analyst_negative":2.24726642279907}},"period":"FY2026Q3","metrics":{"always":{"n":4,"correct":1,"accuracy":0.25,"wins":1,"win_hits":1,"losses":3,"loss_hits":0,"balanced":0.5,"brier":null},"history":{"n":4,"correct":1,"accuracy":0.25,"wins":1,"win_hits":1,"losses":3,"loss_hits":0,"balanced":0.5,"brier":0.28531296832458475},"financial":{"n":4,"correct":1,"accuracy":0.25,"wins":1,"win_hits":0,"losses":3,"loss_hits":1,"balanced":0.16666666666666666,"brier":0.32258928677392146},"management":{"n":4,"correct":1,"accuracy":0.25,"wins":1,"win_hits":0,"losses":3,"loss_hits":1,"balanced":0.16666666666666666,"brier":0.3113144311201185},"combined":{"n":4,"correct":1,"accuracy":0.25,"wins":1,"win_hits":0,"losses":3,"loss_hits":1,"balanced":0.16666666666666666,"brier":0.3096940212688831},"language":{"n":4,"correct":2,"accuracy":0.5,"wins":1,"win_hits":0,"losses":3,"loss_hits":2,"balanced":0.3333333333333333,"brier":0.27940968293198254},"quantified":{"n":4,"correct":2,"accuracy":0.5,"wins":1,"win_hits":0,"losses":3,"loss_hits":2,"balanced":0.3333333333333333,"brier":0.3198044809566475},"financial_market":{"n":4,"correct":1,"accuracy":0.25,"wins":1,"win_hits":0,"losses":3,"loss_hits":1,"balanced":0.16666666666666666,"brier":0.29974335290237636},"combined_market":{"n":4,"correct":1,"accuracy":0.25,"wins":1,"win_hits":0,"losses":3,"loss_hits":1,"balanced":0.16666666666666666,"brier":0.2987494948782858}},"paired":{"change":-0.012895265505038347,"interval":null},"changes":0,"fixed":0},"transfer":{"model":{"base":0.5,"n":36,"sources":["AAPL","META","MSFT"],"cutoff":"2026-12-02","fits":{"combined":{"intercept":0.013408077608197535,"terms":{"sales_growth":[16.208157946658496,7.943885437803133,0.012931613363637746],"eps_growth":[35.46416758578161,58.44383919041815,0.08431793166286476],"margin":[65.81486666666666,14.113485096078225,-0.11655961758655231],"gap":[-0.1861111111111112,0.6511326788236776,-0.07113172449716272],"missing":[0.6666666666666666,0.4714045207910317,-0.13968837591615263],"prepared_net":[25.569915418990213,8.320879433191479,-0.15831418274273956],"answer_shift":[-12.201108687541492,9.949310738393905,0.19246702462344992],"answer_uncertainty":[8.603826501999547,2.493059152037297,0.16886367565735536],"analyst_negative":[3.91291659129571,2.522261235827473,0.2553736923781332]}},"financial":{"intercept":0.010402440102748715,"terms":{"sales_growth":[16.208157946658496,7.943885437803133,-0.0260056903676996],"eps_growth":[35.46416758578161,58.44383919041815,0.10052719939928836],"margin":[65.81486666666666,14.113485096078225,-0.1524836612727358],"gap":[-0.1861111111111112,0.6511326788236776,-0.12215653813525043],"missing":[0.6666666666666666,0.4714045207910317,-0.22924883410147198]}},"management":{"intercept":0.011659670105111528,"terms":{"sales_growth":[16.208157946658496,7.943885437803133,-0.016418200125813374],"eps_growth":[35.46416758578161,58.44383919041815,0.06595854614963441],"margin":[65.81486666666666,14.113485096078225,-0.13597851368409744],"gap":[-0.1861111111111112,0.6511326788236776,-0.08808120438176087],"missing":[0.6666666666666666,0.4714045207910317,-0.14651208253790637],"prepared_net":[25.569915418990213,8.320879433191479,-0.1482008999230289],"answer_shift":[-12.201108687541492,9.949310738393905,0.1691253683376241],"answer_uncertainty":[8.603826501999547,2.493059152037297,0.14575942546035262]}},"language":{"intercept":5.7832010463231015e-05,"terms":{"prepared_net":[25.569915418990213,8.320879433191479,-0.2199082091345659],"answer_shift":[-12.201108687541492,9.949310738393905,0.2274704550838328],"answer_uncertainty":[8.603826501999547,2.493059152037297,0.18244669410245418],"analyst_negative":[3.91291659129571,2.522261235827473,0.2778072723331124]}}},"recent":{"prepared_net":25.184434397873854,"answer_shift":-12.668308309002208,"answer_uncertainty":8.550872079127384,"analyst_negative":4.073656728387761}},"period":null,"metrics":{"always":{"n":12,"correct":7,"accuracy":0.5833333333333334,"wins":7,"win_hits":7,"losses":5,"loss_hits":0,"balanced":0.5,"brier":null},"history":{"n":12,"correct":4,"accuracy":0.3333333333333333,"wins":7,"win_hits":4,"losses":5,"loss_hits":0,"balanced":0.2857142857142857,"brier":0.29610453648915186},"financial":{"n":12,"correct":5,"accuracy":0.4166666666666667,"wins":7,"win_hits":2,"losses":5,"loss_hits":3,"balanced":0.44285714285714284,"brier":0.2924898409211357},"management":{"n":12,"correct":7,"accuracy":0.5833333333333334,"wins":7,"win_hits":3,"losses":5,"loss_hits":4,"balanced":0.6142857142857143,"brier":0.25796772884578517},"combined":{"n":12,"correct":8,"accuracy":0.6666666666666666,"wins":7,"win_hits":3,"losses":5,"loss_hits":5,"balanced":0.7142857142857143,"brier":0.23975997703639274},"language":{"n":12,"correct":6,"accuracy":0.5,"wins":7,"win_hits":4,"losses":5,"loss_hits":2,"balanced":0.4857142857142857,"brier":0.2609461656431442},"quantified":{"n":12,"correct":8,"accuracy":0.6666666666666666,"wins":7,"win_hits":3,"losses":5,"loss_hits":5,"balanced":0.7142857142857143,"brier":0.2467063783362485},"financial_market":{"n":12,"correct":4,"accuracy":0.3333333333333333,"wins":7,"win_hits":1,"losses":5,"loss_hits":3,"balanced":0.37142857142857144,"brier":0.32386371960282934},"combined_market":{"n":12,"correct":8,"accuracy":0.6666666666666666,"wins":7,"win_hits":3,"losses":5,"loss_hits":5,"balanced":0.7142857142857143,"brier":0.27243111856194185}},"paired":{"change":-0.05272986388474299,"interval":null},"changes":7,"fixed":5}},"scenario":{"record":{"illustrative":true,"ticker":"DEMO","period":"FY2026Q3","day":"2026-12-10","sales_b":108,"prior_sales_b":100,"eps":2.18,"prior_eps":2,"gm":46.2,"low":45,"high":46,"complete":true,"accounting_checked":true,"guide_checked":true,"language":"en","financial_source":"https://example.org/fictional-figures","transcript_source":"https://example.org/fictional-words"},"text":"[prepared] CEO: Our sales grew eight percent this quarter. We saw strong demand for subscriptions and solid renewal rates. The new product reached more locations and customer response was encouraging. We are pleased with the early results. Our focus remains on adding capacity in the regions where customers face the longest wait. We see an opportunity to improve the distribution network and keep service times predictable.\n[prepared] CFO: Quarterly sales reached $108 billion compared with $100 billion last year. Diluted earnings per share increased from $2.00 to $2.18. Gross margin was 46.2 percent. We expect a range of 45 to 46 percent next quarter. The outlook includes higher transport costs and a modest benefit from the timing of product shipments. We have not changed the investment plan.\n[operator] Host: We will take questions now.\n[analyst] A: You mentioned strong demand in the opening remarks. Has the recent slowdown in orders affected the margin guidance? What part of the pressure reflects freight and what part is related to the product mix? Could you give a number for the expected impact of transportation costs next quarter?\n[answer] CFO: The timing of shipments has been difficult to predict. We have seen delays and some additional pressure on unit costs. The exact mix will depend on orders in the final month. We are not confident that the recent improvement in delivery times will persist. We can give you a range for freight costs.\n[analyst] B: I want to return to the earlier question on freight. The margin range is clear but I still do not know the exposure to freight costs alone. Should we assume the headwind will be larger than it was last quarter? Can you provide a range in basis points for the next quarter? Can you clarify the assumptions that you used for shipment volumes when estimating that cost?\n[answer] CFO: We estimate a freight headwind of 20 to 30 basis points next quarter, compared with 10 basis points this quarter. That is included in the range we provided. We could see additional variation if delays continue. We have more uncertainty around regional demand than we had a quarter ago. We will update the transportation estimate after the next cycle of carrier negotiations. We have left a buffer for further changes in delivery times.\n"},"words":{"positive":["accelerate","accelerated","accelerating","acceleration","ahead","attractive","benefit","benefited","benefits","better","confidence","confident","delighted","encouraging","exceed","exceeded","exceeding","exceeds","exceptional","excited","favorable","gain","gains","great","grew","grow","growing","growth","healthy","higher","improve","improved","improvement","improvements","improving","increase","increased","increases","increasing","momentum","opportunities","opportunity","optimistic","outperform","outperformance","outperformed","pleased","positive","profitable","progress","proud","resilience","resilient","robust","solid","strength","strengths","strong","stronger","strongest","success","successful","successfully","tailwind","tailwinds","terrific","thrilled","tremendous","upside"],"negative":["adverse","adversely","challenge","challenges","challenging","concern","concerned","concerns","constrained","constraint","constraints","contraction","decline","declined","declines","declining","decrease","decreased","decreases","decreasing","delay","delayed","delays","deteriorate","deteriorated","deterioration","difficult","difficulties","difficulty","disappointed","disappointing","disappointment","disruption","disruptions","downside","drop","dropped","falling","fell","headwind","headwinds","loss","losses","lost","lower","miss","missed","negative","negatively","pressure","pressured","pressures","problem","problems","reduce","reduced","reduction","risk","risks","shortfall","slowdown","slower","slowing","soft","softer","softness","struggle","struggled","tough","unfavorable","volatile","volatility","weak","weaker","weakness","weaknesses","worse","worst"],"uncertain":["approximately","assume","assuming","assumption","assumptions","cautious","cautiously","could","depending","depends","difficult","estimate","estimated","estimates","expect","expectations","expected","expecting","fluctuate","fluctuations","hard","likely","may","maybe","might","outlook","perhaps","possible","possibly","potential","potentially","probably","roughly","seem","seems","uncertain","uncertainty","unclear","unknown","unlikely","unpredictable","volatility","would"],"negators":["can't","cannot","couldn't","didn't","doesn't","don't","hardly","hasn't","haven't","isn't","neither","never","no","nor","not","unlikely","wasn't","weren't","without","won't","wouldn't"]}}</script>
+<script>
+"use strict";
+const $=id=>document.getElementById(id), D=JSON.parse($("research").textContent);
+const names={AAPL:"Apple",META:"Meta",MSFT:"Microsoft"}, roles=["prepared","answer","analyst"];
+const L={prepared_net:"Prepared net tone",answer_shift:"Answers − prepared",answer_uncertainty:"Answer uncertainty",analyst_negative:"Analyst negativity"};
+const mnames={always:"Always outperform",history:"Historical rate",financial:"Financial only",management:"+ Management",combined:"+ Analysts · full",language:"Language only",quantified:"Full + numbers",financial_market:"Financial + market",combined_market:"Full + market"};
+const put=(id,s)=>{$(id).textContent=s}, hide=(id,b)=>{$(id).hidden=!!b};
+const pct=(s,d=1)=>s==null?"—":(100*s).toFixed(d)+"%", signed=(s,d=2)=>(s>0?"+":"")+s.toFixed(d);
+const fmt=s=>s.replace(/Q/," Q"), check=(t,msg)=>{if(!t)throw Error(msg)};
+const tr=(a,hi=false)=>'<tr'+(hi?' class="hi"':'')+'>'+a.map(s=>'<td>'+s+'</td>').join('')+'</tr>';
+let view="New",company="AAPL",fictional=false;
+function tab(t){
+  view=t;
+  for(const k of ["New","Results"])$("tab"+k).setAttribute("aria-pressed",String(k===t));
+  hide("choose",t!=="Results");hide("inputs",t!=="New");hide("testing",t!=="Results");hide("workspace",true);
+  if(t==="New"){
+    put("eyebrow","OffScript · Earnings-call research");
+    put("heading","What happens when management goes off script?");
+    put("subheading","Use complete English calls after the training cutoff, or select the fictional example below.");
+  }else results();
+}
+function link(id,url,label){
+  put(id,"");
+  if(!url)return;
+  const a=document.createElement("a");a.href=url;a.textContent=label+" ↗";a.target="_blank";a.rel="noopener noreferrer";$(id).append(a);
+}
+function show(r){
+  const c=r.event, x=c.x, s=r.scores, st=c.stats, pool=r.training==="transfer";
+  hide("workspace",false);
+  put("stamp",(r.demo?"Fictional scenario · ":"")+c.ticker+" · "+fmt(c.period)+" · "+(pool?"Experimental transfer":"Issuer model"));
+  put("score",pct(s.combined,2));put("direction",s.combined>=.5?"Outperform":"Do not outperform");
+  put("delta","Adding language moved the score "+signed(100*(s.combined-s.financial))+" pp."+((s.financial>=.5)!=(s.combined>=.5)?" The direction changed.":""));
+  put("train",r.n+" settled calls from "+Object.keys(r.sources).join(", ")+" · last exit "+r.last_exit+(pool?". Target excluded. Evidence is limited.":"."));
+  $("bars").innerHTML=["history","financial","management","combined"].map(k=>'<div class="sbar '+(k==="combined"?"main":"")+'"><span>'+mnames[k]+'</span><div class="rail"><i style="width:'+pct(s[k],3)+'"></i></div><b>'+pct(s[k])+'</b></div>').join("");
+  $("financial").innerHTML=tr(["Sales ($bn)",c.sales_b.toFixed(3),c.prior_sales_b.toFixed(3),signed(x.sales_growth,1)+"%"])+tr(["EPS ($)",c.eps.toFixed(2),c.prior_eps.toFixed(2),signed(x.eps_growth,1)+"%"]);
+  put("guidance","Gross margin "+c.gm.toFixed(2)+"%. "+(c.low===null?"No numerical consolidated margin guide.":"Next-quarter guidance "+c.low+"% to "+c.high+"%. Midpoint gap "+signed(x.gap)+" pp."));
+  put("refname",pool?"Peer avg.":"Prior 4 avg.");
+  $("language").innerHTML=Object.entries(L).map(([k,label])=>tr([label,signed(x[k]),signed(r.prior_four[k])])).join("");
+  put("insight","Using average Q&A language from the last four calls "+(pool?"per training company":"for this company")+" gives "+pct(r.qa_reference)+". Accounting and prepared tone stay fixed.");
+  put("counts","Management’s answer tone was "+signed(st.answer.net)+" per 1,000 words. "+st.answer.quantified+" of "+st.answer.substantive+" answers with at least 20 words contained a dollar amount, percentage or other measured figure.");
+  $("turns").innerHTML=roles.map(k=>tr([{prepared:"Prepared",answer:"Answers",analyst:"Questions"}[k],...["words","positive","negative","uncertain","negated"].map(f=>st[k][f])])).join("");
+  link("finSource",!r.demo&&c.financial_source,"Financial release");link("textSource",!r.demo&&c.transcript_source,"Call transcript");
+}
+function results(){
+  company=$("issuer").value;
+  const {metrics:m,changes:n,fixed:good,paired:p}=D.models[company], pool=company==="transfer";
+  put("eyebrow","Model comparison · "+(pool?"Held-out companies":company));
+  put("heading","Does language improve the forecast?");
+  put("subheading","Same calls, same cutoff. The accounting model and the full model are fitted separately.");
+  put("testtag",(pool?"Target company excluded":"Expanding history")+" · "+m.combined.n+" forecasts");
+  put("testtitle","Adding language changed "+n+(n===1?" decision":" decisions"));
+  put("testnote",good+" corrected, "+(n-good)+" newly incorrect. The full model identified "+m.combined.loss_hits+" of "+m.combined.losses+" non-wins.");
+  $("performance").innerHTML=Object.entries(m).map(([k,a])=>tr([mnames[k],a.correct+"/"+a.n,pct(a.accuracy),pct(a.balanced),a.brier==null?"—":a.brier.toFixed(4),a.losses?a.loss_hits+"/"+a.losses:"—"],k==="combined")).join("");
+  put("interval","Change in Brier loss "+signed(p.change,4)+". "+(p.interval?"Descriptive 95% block interval ["+p.interval.map(v=>signed(v,4)).join(", ")+"].":"Too little independent evidence for a meaningful interval."));
+  put("how",pool?"Each test excludes the company being evaluated and uses the latest 12 settled events per other eligible issuer.":"Each forecast uses only this firm’s own observed history.");
+}
+function speechStats(text,strict=true){
+  const rows=[], W=D.words;
+  for(const raw of text.split(/\r?\n/)){
+    const line=raw.trim();if(!line)continue;
+    const m=line.match(/^\[(prepared|analyst|answer|operator)\]\s*([^:]+):\s*(.*)$/i);
+    if(m){check(m[2].trim(),"Supply a name for each turn.");rows.push({role:m[1].toLowerCase(),body:m[3]})}
+    else{check(rows.length&&!line.startsWith("["),"Check role tags, names and colons.");rows[rows.length-1].body+=" "+line}
+  }
+  const st={};let qa=false;
+  for(const {role:k,body} of rows){
+    if(k==="operator")continue;
+    if(k==="analyst")qa=true;
+    if(strict)check(body.trim()&&!(k==="prepared"&&qa)&&!(k==="answer"&&!qa),"Check empty turns and the Q&A sequence.");
+    const a=st[k]||(st[k]={words:0,positive:0,negative:0,negated:0,uncertain:0,turns:0,substantive:0,quantified:0});
+    const s=body.toLowerCase().replace(/’/g,"'");let prev=[],n=0;a.turns++;
+    for(const token of s.match(/[a-z]+(?:'[a-z]+)?|[.!?,;:\n]/g)||[]){
+      if(!/^[a-z]/.test(token)){prev=[];continue}
+      n++;if(["but","however","although","yet"].includes(token))prev=[];
+      if(W.uncertain.includes(token))a.uncertain++;
+      const dir=W.positive.includes(token)?"positive":W.negative.includes(token)?"negative":"";
+      if(dir)a[prev.slice(-3).some(z=>W.negators.includes(z))?"negated":dir]++;
+      prev.push(token);
+    }
+    if(n>=20){a.substantive++;if(/\$\s*\d|\b\d+(?:[.,]\d+)*\s*(?:%|percent\b|basis points?\b|bps\b|million\b|billion\b|trillion\b)/i.test(s))a.quantified++}
+    a.words+=n;
+  }
+  check(Object.keys(st).length,"Paste a tagged English transcript first.");
+  for(const k of roles){
+    const a=st[k];if(!a&&!strict)continue;
+    check(a&&a.words>=(strict?100:1),"Need "+(strict?"100 words":"English words")+" in "+k+".");
+    a.net=1000*(a.positive-a.negative)/a.words;a.uncertainty=1000*a.uncertain/a.words;a.negative_rate=1000*a.negative/a.words;
+  }
+  if(strict)check(st.answer.substantive,"Need at least one answer with 20 words.");
+  return st;
+}
+function scoreFit(model,x){
+  let z=model.intercept;
+  for(const [k,[mu,sd,b]] of Object.entries(model.terms)){
+    check(Number.isFinite(x[k]),"Invalid feature "+k);
+    if(sd>1e-10)z+=b*Math.max(-3,Math.min(3,(x[k]-mu)/sd));
+  }
+  return 1/(1+Math.exp(-z));
+}
+function scoreNew(c,allow,demo=false,wordsOnly=false){
+  const own=D.models[c.ticker];
+  check(own||allow,"No company model. Allow experimental transfer or use wording only.");
+  const model=(own||D.models.transfer).model;
+  check(c.day>model.cutoff&&(!own||c.period>own.period),"Use a later fiscal quarter with a call date after "+model.cutoff+".");
+  const a=c.stats.answer;
+  if(wordsOnly){
+    const x={prepared_net:c.stats.prepared.net,answer_shift:a.net-c.stats.prepared.net,answer_uncertainty:a.uncertainty,analyst_negative:c.stats.analyst.negative_rate};
+    return {model,x,own:!!own,score:scoreFit(model.fits.language,x)};
+  }
+  c.x={sales_growth:100*(c.sales_b/c.prior_sales_b-1),eps_growth:100*(c.eps/c.prior_eps-1),margin:c.gm,
+    missing:c.low===null?1:0,gap:c.low===null?0:(c.low+c.high)/2-c.gm,
+    prepared_net:c.stats.prepared.net,answer_shift:a.net-c.stats.prepared.net,answer_uncertainty:a.uncertainty,analyst_negative:c.stats.analyst.negative_rate};
+  const scores={history:model.base};
+  for(const [k,m] of Object.entries(model.fits))scores[k]=scoreFit(m,c.x);
+  const ref=scoreFit(model.fits.combined,{...c.x,...model.recent,prepared_net:c.x.prepared_net});
+  return {demo,training:own?"issuer":"transfer",event:c,prior_four:model.recent,n:model.n,last_exit:model.cutoff,
+          sources:Object.fromEntries(model.sources.map(t=>[t,model.n/model.sources.length])),scores,qa_reference:ref};
+}
+const field=id=>$(id).value.trim();
+function num(id){const n=Number(field(id));check(field(id)!==""&&Number.isFinite(n),"Check "+id.replaceAll("_"," ")+".");return n}
+function calculate(wordsOnly){
+  const c={ticker:field("ticker").toUpperCase(),period:field("fiscal").toUpperCase(),day:field("day")};
+  check(/^[A-Z][A-Z0-9.-]{0,11}$/.test(c.ticker)&&/^FY\d{4}Q[1-4]$/.test(c.period),"Check the ticker and fiscal quarter.");
+  check(/^\d{4}-\d\d-\d\d$/.test(c.day)&&field("when").slice(0,10)===c.day,"Enter the call date and same-day public availability in New York time.");
+  check($("reviewed").checked,"Verify the call and financial comparisons first.");
+  if(wordsOnly){
+    const url=field("transcript_source");
+    check(/^https:\/\/[^\s/]+/i.test(url)&&$("transcript_source").checkValidity()&&(fictional||!/^https:\/\/example\.org\b/i.test(url)),"Provide a real HTTPS transcript source.");
+    c.stats=speechStats(field("speech"));
+    const {model,x,own,score}=scoreNew(c,$("permit").checked,fictional,true);
+    $("described").innerHTML="<h2>"+(fictional?"Fictional · ":"")+c.ticker+" · "+fmt(c.period)+" · "+pct(score,2)+" · "+(score>=.5?"Outperform":"Do not outperform")+"</h2>"+
+      "<p>Language-only score · "+(own?"Issuer history":"Experimental transfer")+" · "+model.sources.join(", ")+" · "+model.n+" calls · last exit "+model.cutoff+". Historical rate "+pct(model.base)+".</p>"+
+      "<p>20 complete intervals from the next close versus the S&amp;P 500. No accounting controls. The training firms have comparable financial statements. This model is uncalibrated.</p>"+
+      "<table><thead><tr><th>Per 1,000 words</th><th>Call</th><th>Last 4 per firm</th></tr></thead><tbody>"+Object.entries(L).map(([k,l])=>tr([l,signed(x[k]),signed(model.recent[k])])).join("")+"</tbody></table>";
+    hide("described",false);return;
+  }
+  for(const k of ["sales_b","prior_sales_b","eps","prior_eps","gm"])c[k]=num(k);
+  check(c.sales_b>0&&c.prior_sales_b>0&&c.prior_eps>0&&Math.abs(c.gm)<=100,"Positive sales, positive prior EPS and valid gross margin required. Wording-only analysis is available.");
+  check(field("guide"),"Check guidance.");
+  c.low=c.high=null;
+  if(field("guide")==="yes"){
+    c.low=num("low");c.high=num("high");check(-100<=c.low&&c.low<=c.high&&c.high<=100,"Check the margin range.");
+  }
+  for(const k of ["financial_source","transcript_source"]){
+    c[k]=field(k);check(/^https:\/\/[^\s/]+/i.test(c[k])&&$(k).checkValidity(),"Supply valid HTTPS source links.");
+    if(!fictional)check(!/^https:\/\/example\.org\b/i.test(c[k]),"Use genuine sources for a real call.");
+  }
+  c.stats=speechStats(field("speech"));
+  show(scoreNew(c,$("permit").checked,fictional));
+}
+function clearResult(){hide("workspace",true);hide("described",true);put("warning","")}
+function act(only,wordsOnly=false){
+  clearResult();
+  try{
+    if(only){
+      const st=speechStats(field("speech"),false);
+      $("described").innerHTML=(fictional?"Fictional example · ":"")+"Description only. Short excerpts can mislead. Rates per 1,000 words."+
+        "<table><thead><tr><th>Section</th><th>Words</th><th>Net tone</th><th>Uncertainty</th><th>Negative</th></tr></thead><tbody>"+
+        Object.entries(st).map(([k,a])=>tr([k,a.words,signed(a.net),a.uncertainty.toFixed(2),a.negative_rate.toFixed(2)])).join("")+"</tbody></table>";
+      hide("described",false);
+    }else calculate(wordsOnly);
+    $(only||wordsOnly?"described":"workspace").scrollIntoView({block:"start"});
+  }catch(err){put("warning",err.message)}
+}
+function updateGuide(){
+  for(const k of ["low","high"]){$(k).disabled=field("guide")!=="yes";if($(k).disabled)$(k).value=""}
+}
+function clearForm(){
+  $("newform").reset();clearResult();fictional=false;updateGuide();put("mode","No live data connection");
+}
+$("trial").onclick=()=>{
+  clearForm();fictional=true;
+  const c=D.scenario.record;
+  for(const k of ["ticker","day","sales_b","prior_sales_b","eps","prior_eps","gm","low","high","financial_source","transcript_source"])$(k).value=c[k];
+  $("fiscal").value=c.period;$("guide").value="yes";updateGuide();
+  $("when").value=c.day+"T18:45";$("speech").value=D.scenario.text;
+  $("reviewed").checked=$("permit").checked=true;put("mode","Fictional mode · Clear before using real inputs");act(false);
+};
+$("newform").oninput=clearResult;$("newform").onsubmit=e=>e.preventDefault();
+$("upload").onchange=async()=>{clearResult();try{if($("upload").files.length)$("speech").value=await $("upload").files[0].text()}catch(e){put("warning","Could not read the selected file.")}};
+$("guide").onchange=updateGuide;$("clear").onclick=clearForm;
+$("words").onclick=()=>act(false,true);$("analyze").onclick=()=>act(false);$("tone").onclick=()=>act(true);
+$("issuer").onchange=results;
+for(const t of ["New","Results"])$("tab"+t).onclick=()=>tab(t);
+$("issuer").value="AAPL";updateGuide();tab("New");
+</script>
+</body>
+</html>
